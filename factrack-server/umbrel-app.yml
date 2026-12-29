@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: media
 name: Factrack
-version: "0.7.0"
+version: "0.8.0"
 tagline: Trivia for the movies and shows you own
 description: >-
   Factrack shows facts at the moment they happen in a movie or show: a hidden cameo, how a stunt was filmed, a continuity mistake. It adds a small subtitle file next to each video, so the facts play in Plex, Jellyfin or Emby. Your videos are not changed.
@@ -17,7 +17,7 @@ description: >-
 
 
   Plex is recommended. Jellyfin, Emby and plain folders are experimental. Drafting new facts with an AI provider is optional and uses your own paid key.
-releaseNotes: ""
+releaseNotes: "Works with more of the apps around your media server and sends messages to more places. Full notes: https://github.com/cmgfender/factrack-server/releases/tag/v0.8.0"
 developer: cmgfender
 website: https://charleschuckcharlie.com/factrack/server
 dependencies: []

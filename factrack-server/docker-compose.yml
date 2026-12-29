@@ -8,7 +8,7 @@ services:
       PROXY_AUTH_WHITELIST: "/api/v1/*"
 
   server:
-    image: ghcr.io/cmgfender/factrack-server:0.7.0@sha256:b40ed51be932fc00c24e05f7a440a458c853928e206c04ce467faa7309526bdb
+    image: ghcr.io/cmgfender/factrack-server:0.8.0@sha256:6ec8f2927bb23072157b5e994700ff08149ad2c5640f46742b0f012573cb7fbe
     restart: on-failure
     environment:
       PUID: "1000"

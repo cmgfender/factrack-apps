@@ -1,5 +1,5 @@
 name: Factrack
-version: "0.7.0"
+version: "0.8.0"
 slug: factrack
 description: Trivia for the movies and shows you own, as a subtitle track for Plex, Jellyfin or Emby
 url: https://github.com/cmgfender/factrack-server
