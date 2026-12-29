@@ -1,0 +1,24 @@
+name: Factrack
+version: "0.7.0"
+slug: factrack
+description: Trivia for the movies and shows you own, as a subtitle track for Plex, Jellyfin or Emby
+url: https://github.com/cmgfender/factrack-server
+image: ghcr.io/cmgfender/factrack-server
+arch:
+  - amd64
+  - aarch64
+init: false
+startup: application
+boot: auto
+webui: "http://[HOST]:[PORT:8642]"
+ports:
+  8642/tcp: 8642
+ports_description:
+  8642/tcp: Web page and player API
+map:
+  - type: media
+    read_only: false
+environment:
+  FACTRACK_CONFIG: /data
+  PUID: "0"
+  PGID: "0"

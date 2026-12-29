@@ -1,0 +1,38 @@
+manifestVersion: 1
+id: factrack-server
+storage:
+  dataRoot: data
+category: media
+name: Factrack
+version: "0.7.0"
+tagline: Trivia for the movies and shows you own
+description: >-
+  Factrack shows facts at the moment they happen in a movie or show: a hidden cameo, how a stunt was filmed, a continuity mistake. It adds a small subtitle file next to each video, so the facts play in Plex, Jellyfin or Emby. Your videos are not changed.
+
+
+  Factrack looks in your Umbrel's Downloads folder, which it sees as /media. Open it, follow the setup and set a password. Then choose Community facts only to use the free facts.
+
+
+  Show facts on their own, together with the dialogue, or on your phone while the TV stays clear. Open a fact to see its source. Spoilers can be hidden for a first watch.
+
+
+  Plex is recommended. Jellyfin, Emby and plain folders are experimental. Drafting new facts with an AI provider is optional and uses your own paid key.
+releaseNotes: ""
+developer: cmgfender
+website: https://charleschuckcharlie.com/factrack/server
+dependencies: []
+permissions:
+  - STORAGE_DOWNLOADS
+repo: https://github.com/cmgfender/factrack-server
+support: https://github.com/cmgfender/factrack-server/issues
+port: 8642
+icon: https://raw.githubusercontent.com/cmgfender/factrack-server/main/unraid/icon.png
+gallery:
+  - https://raw.githubusercontent.com/cmgfender/factrack-server/main/unraid/screenshots/1-library.png
+  - https://raw.githubusercontent.com/cmgfender/factrack-server/main/unraid/screenshots/2-notes-with-proof.png
+  - https://raw.githubusercontent.com/cmgfender/factrack-server/main/unraid/screenshots/3-now-playing-phone.png
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+submitter: cmgfender
+submission: https://github.com/cmgfender/factrack-apps

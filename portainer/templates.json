@@ -1,0 +1,43 @@
+{
+  "version": "3",
+  "templates": [
+    {
+      "id": 1,
+      "type": 1,
+      "title": "Factrack",
+      "name": "factrack",
+      "description": "Adds trivia to the movies and shows you own, as a subtitle track that plays in Plex, Jellyfin or Emby. Source: https://github.com/cmgfender/factrack-server",
+      "categories": ["Media", "Video"],
+      "platform": "linux",
+      "logo": "https://raw.githubusercontent.com/cmgfender/factrack-server/main/unraid/icon.png",
+      "image": "ghcr.io/cmgfender/factrack-server:latest",
+      "restart_policy": "unless-stopped",
+      "ports": ["8642:8642/tcp"],
+      "volumes": [
+        { "container": "/config" },
+        { "container": "/media", "bind": "/srv/media" }
+      ],
+      "env": [
+        {
+          "name": "PUID",
+          "label": "User ID",
+          "description": "The user Factrack runs as. It needs write access to your media. Run id -u to find yours.",
+          "default": "1000"
+        },
+        {
+          "name": "PGID",
+          "label": "Group ID",
+          "description": "The group Factrack runs as. Run id -g to find yours.",
+          "default": "1000"
+        },
+        {
+          "name": "TZ",
+          "label": "Timezone",
+          "description": "Used for scheduled checks, such as America/New_York",
+          "default": "Etc/UTC"
+        }
+      ],
+      "note": "Before you deploy, change <code>/srv/media</code> to the folder Plex, Jellyfin or Emby plays from. Factrack writes a small subtitle file next to each video, so it needs write access. Then open <code>http://&lt;your-host&gt;:8642</code> and follow the setup. Set a password there: until you do, anyone on your network can change the settings. Docs: <a href=\"https://github.com/cmgfender/factrack-server/blob/main/docs/FIRST-RUN.md\" target=\"_blank\">your first movie</a>"
+    }
+  ]
+}
